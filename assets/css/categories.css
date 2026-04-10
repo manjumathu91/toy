@@ -1,0 +1,19 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Rubik', sans-serif;
+}
+@keyframes marquee {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-50%); }
+    }
+    .animate-marquee {
+        display: flex;
+        width: max-content;
+        animation: marquee 10s linear infinite; /* Speed-ai inga adjust pannikalam */
+    }
+    /* Mouse mela vacha scroll stop aagum (Optional) */
+    .animate-marquee:hover {
+        animation-play-state: paused;
+    }
